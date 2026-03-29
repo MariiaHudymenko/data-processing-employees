@@ -1,0 +1,17 @@
+venv/
+your_surname/
+env/
+
+__pycache__/
+*.pyc
+
+employees.csv
+employees.xlsx
+
+.vscode/
+
+.DS_Store
+Thumbs.db
+
+*.xlsx
+~$*
